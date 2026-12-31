@@ -1,0 +1,26 @@
+{
+  "name": "archive-2026",
+  "version": "1.0.0",
+  "description": "Zero-dependency 2026 GitHub Builder Archive & Solana Memo Proof-of-Ship Time Capsule (pure Node 18+ & browser ES modules, 0 npm deps).",
+  "type": "module",
+  "bin": {
+    "archive-2026": "./src/cli.mjs"
+  },
+  "scripts": {
+    "test": "node --test test/solana-archive.test.mjs"
+  },
+  "keywords": [
+    "solana",
+    "solana-memo",
+    "github-archive",
+    "proof-of-ship",
+    "zero-dependency",
+    "devchallenge",
+    "newyearchallenge"
+  ],
+  "author": "Lin Wei <https://github.com/wei1212wei>",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
